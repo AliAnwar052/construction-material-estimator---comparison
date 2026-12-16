@@ -1,0 +1,28 @@
+{
+  "name": "project1",
+  "owner": "alianwar",
+  "budget": 1000.0,
+  "labour_pct": 20.0,
+  "tax_pct": 20.0,
+  "discount_pct": 90.0,
+  "client": {
+    "name": "ali",
+    "phone": "0123456789",
+    "address": "jandali bangla",
+    "site": "mian channu"
+  },
+  "lines": [
+    {
+      "material": "Cement",
+      "category": "Cement & Concrete",
+      "unit": "bag",
+      "supplier": "Fauji Cement Point",
+      "phone": "0322-1230987",
+      "quantity": 6.0,
+      "unit_price": 1235.0,
+      "discount_pct": 0.0
+    }
+  ],
+  "created": "2026-12-16 14:06:38",
+  "updated": "2026-12-16 14:11:53"
+}
